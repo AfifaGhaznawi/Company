@@ -1,0 +1,45 @@
+body{
+    font-family:Poppins;
+    margin:0;
+    transition:0.3s;
+    }
+    
+    .hero{
+    height:100vh;
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    }
+    
+    .video-bg{
+    position:absolute;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    z-index:-2;
+    }
+    
+    .overlay{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.6);
+    }
+    
+    .card{
+    transition:0.3s;
+    border:none;
+    }
+    
+    .card:hover{
+    transform:translateY(-8px);
+    background:#0d6efd;
+    color:white;
+    }
+    
+    /* DARK MODE */
+    body.dark{
+    background:#0b0f1a;
+    color:white;
+    }
